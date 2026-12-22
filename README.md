@@ -1,2 +1,8 @@
 # Coding-Projects
-Here are my coding projects that I have built based on my hobbies and work experiences! Feel free to review them as you please. Thank you very much and God Bless!
+Welcome to my coding portfolio! This repository showcases a collection of projects I have developed throughout my Computer Engineering studies, personal interests, and professional experiences.
+
+These projects demonstrate my skills in software development, data automation, web scraping, web development, and problem-solving using various programming languages and technologies.
+
+Feel free to explore the source codes and documentation provided in each project folder.
+
+Thank you for visiting, and God bless!
