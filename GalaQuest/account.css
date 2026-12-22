@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=Lilita+One&family=Yellowtail&display=swap');
+/* Account-only layout; keep the rest of the website unchanged. */
+.account-page {margin:0;background:#fbe9e7;color:#104e59;}
+.account-page * {box-sizing:border-box;}
+.account-page [hidden]{display:none!important;}
+.account-page a {color:inherit;text-decoration:none;}
+.account-page .profile-header{color:white;}
+.account-page .profile-card{background:white;border-radius:22px;}
+.account-page .profile-container{margin:auto;}
+.account-page .profile-avatar{display:grid;place-items:center;border-radius:50%;background:#104e59;color:white;font-size:36px;}
+.account-page .profile-card input,.account-page .profile-card textarea{display:block;width:100%;padding:13px;border:1px solid #b7cccc;border-radius:10px;margin:8px 0 20px;font:inherit;}
+.account-page .profile-button{display:block;width:100%;border:0;border-radius:24px;padding:12px 16px;background:#104e59;color:white;font-weight:600;text-align:center;cursor:pointer;}
+.account-page .profile-button:disabled{background:#e2e9e9;color:#496165;cursor:not-allowed;}
+.account-page .points-card{background:linear-gradient(135deg,#104e59,#19899b);color:white;padding:28px;border-radius:22px;}
+.account-page progress{width:100%;accent-color:#ffdfa0;}
+.account-page .profile-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center;margin-top:18px;}
+.account-page .profile-stats>div{padding:14px 5px;background:#ffffff18;border-radius:12px;}
+.account-page .profile-stats strong{font-size:26px;}
+.account-page .profile-stats p{font-size:12px;margin:6px 0;}
+.account-page .reward-item{border:1px solid #dce5e6;border-radius:15px;padding:16px;margin:12px 0;}
+.account-page details{background:#ffffff12;padding:12px;border-radius:12px;}
+/* V3 account typography and membership components */
+.account-page, .account-page button, .account-page input, .account-page textarea,
+.account-page select, .account-page label, .account-page p, .account-page a,
+.account-page small, .account-page summary, .account-page dt, .account-page dd {
+    font-family: "Inter", Arial, sans-serif;
+}
+.account-page h1, .account-page h2, .account-page h3 {font-family:"Fraunces", Georgia, serif; font-weight:800; line-height:1.15;}
+.account-page .account-brand {font-family:"Lilita One", sans-serif; font-weight:400; font-size:30px; letter-spacing:2px; display:block; margin-bottom:16px;}
+.account-page .profile-header {padding:30px max(6%,calc((100% - 900px)/2)); background:linear-gradient(115deg,#104e59,#19899b);}
+.account-page .profile-header h1 {font-size:clamp(32px,5vw,48px);margin:24px 0 8px;}
+.account-page .profile-header p {font-family:"Yellowtail",cursive;font-size:30px;margin:0;}
+.account-page .profile-container {max-width:900px;padding:28px 22px 44px;}
+.account-page .profile-card {margin:0 0 22px;padding:24px;box-shadow:0 6px 18px #104e590b;}
+.account-page .profile-card h2 {font-size:clamp(24px,4vw,30px);margin:8px 0 12px;}
+.account-intro {display:flex;align-items:center;gap:20px;flex-wrap:wrap;}
+.account-intro > div:last-child {min-width:0;flex:1;overflow-wrap:anywhere;}
+.account-page .profile-avatar {position:relative; flex:0 0 110px;width:110px;height:110px;overflow:hidden;border:4px solid #e9a697;}
+.profile-avatar img {width:100%;height:100%;object-fit:cover;position:absolute;inset:0;}
+.photo-label,.text-button {display:inline-block;cursor:pointer;font-size:13px;font-weight:600;text-decoration:underline;color:#104e59;border:0;background:transparent;padding:0;margin:5px 12px 0 0;}
+.account-page .profile-card input[type=file] {display:none;}
+.account-page .profile-card select {display:block;width:100%;padding:13px;border:1px solid #b7cccc;border-radius:10px;margin:8px 0 20px;background:white;color:#104e59;}
+.account-page .profile-card small,.membership-card small,.points-card small {font-weight:700;font-size:11px;letter-spacing:1.5px;}
+.membership-card {background:linear-gradient(120deg,#104e59,#19899b);color:white;padding:28px;border-radius:22px;margin-bottom:22px;}
+.membership-card h2 {font-size:32px;margin:8px 0;}
+.membership-card details {background:#ffffff12;color:white;margin:16px 0 0;}
+.card-details {display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;}
+.card-details dt {font-size:11px;font-weight:600;color:#d8eff2;}
+.card-details dd {margin:5px 0 0;font-size:14px;overflow-wrap:anywhere;}
+#cardStatus {font-weight:800;color:#ffdfa0;}
+.account-page .points-display {color:#ffdfa0;font-size:54px;margin:10px 0;}
+.account-page .points-card {margin-bottom:22px;}
+.account-page .profile-button {margin:10px 0 0;}
+.account-page .secondary-button {color:#104e59;background:white;border:1px solid #104e59;}
+.membership-card .profile-button {background:white;color:#104e59;}
+.reward-tiers {display:flex;flex-wrap:wrap;gap:8px;margin:15px 0 20px;}
+.reward-tiers span {background:#fbe9e7;padding:8px 12px;border-radius:20px;font-size:12px;font-weight:700;}
+.passport-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin:16px 0;}
+.passport-stamp {display:flex;align-items:center;flex-direction:column;justify-content:center;gap:8px;text-align:center;padding:16px 10px;border:2px dashed #19899b;border-radius:15px;background:#f4faf9;min-height:130px;}
+.passport-stamp strong {font-family:"Fraunces",serif;font-size:15px;}
+.stamp-symbol {font-size:28px;color:#19899b;}
+.passport-stamp small {letter-spacing:0!important;font-size:10px!important;}
+.renewal-grid {display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.renewal-grid div {background:#fbe9e7;padding:16px;border-radius:12px;}
+.renewal-grid strong {font-family:"Fraunces",serif;font-size:22px;}
+.renewal-grid p {margin:8px 0 0;}
+.break-text {overflow-wrap:anywhere;word-break:break-word;}
+.account-status {position:sticky;bottom:0;margin:0;z-index:20;background:#104e59;color:white;text-align:center;padding:12px 18px;}
+.account-status:empty {display:none;}
+#issuedQR {display:flex;justify-content:center;margin:12px 0;}
+#issuedQR img,#issuedQR canvas {max-width:100%;height:auto!important;}
+@media(max-width:550px){.account-page .profile-container{padding:18px 12px 36px}.account-page .profile-card,.membership-card,.account-page .points-card{padding:18px}.card-details{grid-template-columns:1fr 1fr}.account-intro{gap:12px}.account-page .profile-avatar{width:82px;height:82px;flex-basis:82px}.renewal-grid{grid-template-columns:1fr}.profile-stats p{font-size:11px}}
+
+.account-page #cardStatus{display:inline-block;border-radius:20px;padding:7px 13px;background:#ffffff20;font-size:12px;letter-spacing:.6px;}
+.account-page #cardStatus[data-state=expired]{background:#fbe9e7;color:#8a2929;}
+.account-page #cardStatus[data-state=active]{background:#e3f5e9;color:#165637;}
+.validity-note{color:#fff0c9;font-size:14px;}
+.account-page .membership-renew{display:inline-block;color:white;text-decoration:underline;font-weight:600;font-size:13px;margin:8px 0;}
+.point-markers{display:flex;justify-content:space-between;font-size:12px;color:#fff0c9;}
+.perk-grid,.reward-offer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+.perk-grid>div{background:#fbe9e7;border-radius:16px;padding:18px;}
+.perk-grid strong{font-family:Fraunces,Georgia,serif;font-size:22px;}
+.fine-print{font-size:12px;color:#526e73;}
+.reward-tier-group{margin:24px 0;background:#f5f9f9;padding:16px;border-radius:18px;}
+.reward-tier-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+.reward-tier-heading h3{margin:0;}
+.tier-price{background:#104e59;color:white;border-radius:20px;padding:8px 12px;font-size:12px;font-weight:700;}
+.reward-offer-grid .reward-item{background:white;display:flex;flex-direction:column;min-width:0;margin:8px 0 0;}
+.reward-offer-grid .reward-item h3{font-size:18px;margin:0;}
+.reward-offer-grid .reward-item p{flex:1;}
+@media(max-width:550px){.perk-grid,.reward-offer-grid{grid-template-columns:1fr}.account-page .profile-stats strong{font-size:20px}}

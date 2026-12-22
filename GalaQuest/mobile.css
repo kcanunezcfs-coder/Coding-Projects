@@ -1,0 +1,448 @@
+
+/* =====================================
+   GALAQUEST MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    html {
+        scroll-padding-top: 90px;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    main {
+        width: 100%;
+        max-width: 100%;
+        padding: 15px 18px 35px;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    section {
+        margin-bottom: 35px;
+    }
+
+    /* HERO BANNER */
+
+    .hero,
+    .about-hero {
+        min-height: 320px;
+        padding: 25px 20px;
+        background-position: center;
+    }
+
+    .hero h1,
+    .about-hero h1 {
+        font-family: "Yellowtail", cursive;
+        font-size: clamp(45px, 10vw, 65px);
+        line-height: 1.1;
+        margin-top: 40px;
+    }
+
+    .logo h2 {
+        font-family: "Lilita One", sans-serif;
+        font-size: 29px;
+        letter-spacing: 2px;
+    }
+
+    .logo small {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+        width: calc(100% - 24px);
+        max-width: 100%;
+        gap: 12px;
+        padding: 12px 15px;
+        border-radius: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: -20px auto 25px;
+    }
+
+    .navbar a {
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+    .navbar button,
+    #loginLink {
+        font-size: 11px;
+        padding: 10px 15px;
+    }
+
+    /* FEATURE CARDS */
+
+    .features {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .feature {
+        padding: 15px 10px;
+    }
+
+    .feature h3 {
+        font-size: 14px;
+    }
+
+    .feature p {
+        font-size: 12px;
+    }
+
+    /* SECTION HEADINGS */
+
+    .section-heading {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    #viewAllButton {
+        font-size: 12px;
+        padding: 10px 16px;
+    }
+
+    #searchInput {
+        font-size: 16px;
+    }
+
+    /* LANDMARK CARDS */
+
+    .landmark-card {
+        display: flex;
+        flex-direction: column;
+        border-radius: 18px;
+        overflow: hidden;
+    }
+
+    .landmark-image {
+        width: 100%;
+        min-height: 210px;
+        aspect-ratio: 16 / 9;
+    }
+
+    .landmark-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .landmark-info {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .landmark-info h3,
+    .landmark-info h3 a {
+        font-size: 22px;
+        line-height: 1.2;
+    }
+
+    .landmark-info p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .collection-button {
+        min-height: 44px;
+        width: 100%;
+    }
+
+    /* COMMUNITY BANNER */
+
+    .community-banner,
+    .about-page .about-cta {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) 85px !important;
+        align-items: center !important;
+        gap: 12px !important;
+        padding: 22px !important;
+        min-height: 190px !important;
+        border-radius: 20px;
+    }
+
+    .community-banner h2,
+    .about-cta h2,
+    .community-banner .community-content h2 {
+        font-family: "Yellowtail", cursive;
+        font-size: 34px;
+        line-height: 1.1;
+    }
+
+    .community-banner p,
+    .about-cta p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .community-compass,
+    .about-compass {
+        width: 85px;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .community-banner svg,
+    .about-cta svg {
+        width: 85px !important;
+        max-width: 100%;
+        height: auto !important;
+    }
+
+    .light-button {
+        font-size: 11px;
+        padding: 11px 15px;
+    }
+
+    /* TRAVEL JOURNAL */
+
+    #journal {
+        margin-top: 40px;
+    }
+
+    #journal h2 {
+        font-size: 28px;
+    }
+
+    #journal .journal-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+        overflow: visible;
+    }
+
+    #journal .journal-card {
+        width: 100%;
+        min-width: 0;
+        border-radius: 18px;
+        overflow: hidden;
+    }
+
+    #journal .journal-card img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 2 / 1;
+        object-fit: cover;
+    }
+
+    #journal .journal-info {
+        padding: 18px;
+    }
+
+    #journal .journal-info h3 {
+        font-size: 20px;
+    }
+
+    /* ABOUT PAGE */
+
+    .about-main {
+        padding: 15px 18px 35px;
+    }
+
+    .our-story {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .story-content h2 {
+        font-size: 28px;
+    }
+
+    .story-content p {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .story-image img {
+        width: 100%;
+        border-radius: 18px;
+    }
+
+    .about-steps {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .about-step {
+        padding: 22px 18px;
+    }
+
+    .about-collect {
+        grid-column: auto;
+    }
+
+    /* MEET THE TEAM */
+
+    .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .team-card,
+    .team-card:nth-child(7),
+    .team-card:nth-child(8) {
+        grid-column: auto;
+        min-width: 0;
+        padding: 20px 10px;
+        min-height: 180px;
+    }
+
+    .team-card img {
+        width: 85px;
+        height: 85px;
+    }
+
+    .team-card h3 {
+        font-size: 11px;
+        overflow-wrap: anywhere;
+    }
+
+    .team-card p {
+        font-size: 9px;
+    }
+
+    /* FREQUENTLY ASKED QUESTIONS */
+
+    .faq-section {
+        width: 100%;
+        margin: 35px auto;
+    }
+
+    .faq-section h2 {
+        font-size: 28px;
+    }
+
+    .faq-section details {
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .faq-section summary {
+        font-size: 14px;
+    }
+
+    .faq-section details p {
+        font-size: 13px;
+    }
+
+    /* MY ACCOUNT */
+
+    .profile-container,
+    .account-container,
+    .account-main {
+        width: 100%;
+        max-width: 100%;
+        padding: 15px;
+    }
+
+    .profile-header {
+        padding: 25px 20px;
+    }
+
+    .profile-card,
+    .account-card,
+    .points-card {
+        padding: 20px;
+        border-radius: 18px;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .profile-stats {
+        gap: 8px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .profile-stats strong {
+        font-size: 23px;
+    }
+
+    .profile-stats p {
+        font-size: 10px;
+    }
+
+    .reward-item {
+        padding: 15px;
+    }
+
+    .reward-item h3 {
+        font-size: 18px;
+    }
+
+    /* FORMS AND TOUCH CONTROLS */
+
+    input,
+    textarea,
+    select {
+        max-width: 100%;
+        font-size: 16px;
+    }
+
+    button,
+    .profile-button {
+        min-height: 44px;
+        touch-action: manipulation;
+    }
+
+    progress {
+        max-width: 100%;
+    }
+
+    canvas {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* FOOTER */
+
+    footer {
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+}
+
+/* SMALLER MOBILE PHONES */
+
+@media screen and (max-width: 380px) {
+
+    .navbar {
+        gap: 9px;
+        padding: 12px;
+    }
+
+    .navbar a {
+        font-size: 10px;
+    }
+
+    .community-banner,
+    .about-page .about-cta {
+        grid-template-columns: minmax(0, 1fr) 60px !important;
+        padding: 18px !important;
+    }
+
+    .community-banner svg,
+    .about-cta svg {
+        width: 60px !important;
+    }
+
+    .community-banner h2,
+    .about-cta h2 {
+        font-size: 29px;
+    }
+
+    .team-card h3 {
+        font-size: 10px;
+    }
+}

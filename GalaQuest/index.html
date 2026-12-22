@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="mobile.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GalaQuest Philippines</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="hero" id="home">
+
+        <a href="#home" class="logo">
+            <small>PHILIPPINES</small>
+            <h2>GALAQUEST</h2>
+            <small>TAP. EXPLORE. COLLECT.</small>
+        </a>
+
+        <h1>Smarter Way<br>To Wander</h1>
+
+    </header>
+
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="#faq">FAQs</a>
+        <a href="#landmarks">Search Trips</a>
+        <a href="#collection">My Collection</a>
+        <a href="login.html" id="loginLink">Login</a>
+        <a href="profile.html" id="profileLink" hidden>
+    My Account
+</a>
+        <button id="logoutButton" hidden>Logout</button>
+    </nav>
+
+    <main>
+
+        <section class="features">
+
+            <a href="#landmarks" class="feature">
+                <span>📍</span>
+                <h3>Tap to Explore</h3>
+                <p>Landmarks around you</p>
+            </a>
+
+            <a href="profile.html" class="feature">
+                <span>✓</span>
+                <h3>Collect Stamps</h3>
+                <p>Verify visits and earn stamps</p>
+            </a>
+
+            <a href="#landmarks" class="feature" id="communityLink">
+                <span>★</span>
+                <h3>Community Picks</h3>
+                <p>Discover popular destinations</p>
+            </a>
+
+            <a href="https://www.google.com/maps"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="feature">
+                <span>🗺</span>
+                <h3>Smarter Routes</h3>
+                <p>Plan stops that make sense</p>
+            </a>
+
+        </section>
+
+        <section id="landmarks">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2 id="landmarkHeading">
+                        Top 5 Landmarks<br>to Visit
+                    </h2>
+
+                    <p>
+                        Explore some of the most loved
+                        places across the Philippines.
+                    </p>
+                </div>
+
+                <button id="viewAllButton">
+                    View all landmarks →
+                </button>
+
+            </div>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search landmarks or locations..."
+            >
+
+            <div id="landmarkList"></div>
+
+        </section>
+
+    
+<section class="community-banner">
+
+    <div class="community-content">
+
+        <small>JOIN THE COMMUNITY</small>
+
+        <h2>Tap. Explore. Collect.</h2>
+
+        <p>
+            Every verified partner visit earns a stamp and a GalaPoint.
+            <br>
+            Share your favorites and see where others
+            are wandering.
+        </p>
+
+        <a class="light-button" href="#collection">
+            Start my collection →
+        </a>
+
+    </div>
+
+    <div class="community-compass">
+
+        <svg viewBox="0 0 180 180"
+             xmlns="http://www.w3.org/2000/svg"
+             role="img"
+             aria-label="GalaQuest compass">
+
+            <!-- Outer dotted circle -->
+
+            <circle
+                cx="90"
+                cy="90"
+                r="79"
+                fill="none"
+                stroke="white"
+                stroke-width="4"
+                stroke-dasharray="1 10"
+                stroke-linecap="round"
+            />
+
+            <!-- Inner compass circle -->
+
+            <circle
+                cx="90"
+                cy="90"
+                r="62"
+                fill="none"
+                stroke="white"
+                stroke-width="4"
+            />
+
+            <!-- North and South needle -->
+
+            <path
+                d="M90 38 L105 90 L90 142 L75 90 Z"
+                fill="#104e59"
+            />
+
+            <!-- East and West needle -->
+
+            <path
+                d="M38 90 L90 75 L142 90 L90 105 Z"
+                fill="#f5b9a9"
+            />
+
+            <!-- Center point -->
+
+            <circle
+                cx="90"
+                cy="90"
+                r="8"
+                fill="white"
+            />
+
+        </svg>
+
+    </div>
+
+</section>
+
+
+<section id="journal" class="travel-journal">
+
+    <h2>Travel Journal</h2>
+
+    <p class="journal-subtitle">
+        Tips, guides and inspiration for your next journey.
+    </p>
+
+    <div class="journal-grid">
+
+        <!-- FIRST ARTICLE -->
+
+        <a class="journal-card"
+           href="https://seeingtheelephant.net/blog/philippines-travel-advice/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <img src="assets/travel-guide.jpg"
+                 alt="Philippine travel guide">
+
+            <div class="journal-info">
+                <h3>First time in the Philippines? Start here</h3>
+                <p>Travel Guide · 5 min read</p>
+            </div>
+
+        </a>
+
+        <!-- SECOND ARTICLE -->
+
+        <a class="journal-card"
+           href="https://www.kkday.com/en/blog/54606/asia-philippines-best-family-friendly-theme-parks-and-attractions-in-and-around-metro-manila"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <img src="assets/amusement-parks.jpg"
+                 alt="Philippine amusement parks">
+
+            <div class="journal-info">
+                <h3>Visiting Philippine amusement parks, the fun way</h3>
+                <p>Travel Guide · 6 min read</p>
+            </div>
+
+        </a>
+
+        <!-- THIRD ARTICLE -->
+
+        <a class="journal-card"
+           href="https://www.siranglente.com/p/old-churches.html"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <img src="assets/heritage-churches.jpg"
+                 alt="Philippine heritage churches">
+
+            <div class="journal-info">
+                <h3>Heritage churches worth the detour</h3>
+                <p>Travel Guide · 4 min read</p>
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+        <section id="collection">
+
+            <h2>My Collection</h2>
+
+            <p id="accountStatus">
+                Sign in to start your collection.
+            </p>
+
+            <div id="collectionList"></div>
+
+        </section>
+
+        
+<section id="faq" class="faq-section">
+
+    <small>WE'RE HERE TO HELP</small>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <p>Everything you need to know about your GalaQuest adventure.</p>
+
+    <h3>Getting Started</h3>
+
+    <details>
+        <summary>What is GalaQuest Philippines?</summary>
+        <p>
+            GalaQuest is an interactive tourism platform
+            that helps travelers discover Philippine
+            landmarks, explore destinations, collect
+            digital stamps and earn rewards.
+        </p>
+    </details>
+
+    <details>
+        <summary>Is GalaQuest free to use?</summary>
+        <p>
+            Yes! You can browse landmarks, explore
+            destinations and create a GalaQuest account
+            for free.
+        </p>
+    </details>
+
+    <details>
+        <summary>How do I create an account?</summary>
+        <p>
+            Select Sign Up, enter your email address
+            and verify your account using the one-time
+            password sent to your inbox.
+        </p>
+    </details>
+
+    <h3>Exploring and Collecting</h3>
+
+    <details>
+        <summary>How do I discover new landmarks?</summary>
+        <p>
+            Browse our home page, view recommended
+            destinations or search for a landmark using
+            its name or location.
+        </p>
+    </details>
+
+    <details>
+        <summary>How do I collect digital stamps?</summary>
+        <p>
+            With an active GalaQuest Card, verify a visit using a partner-issued QR or NFC check-in. Each verified visit earns a digital stamp and one point. Saving a landmark does not earn points.
+        </p>
+    </details>
+
+    <details>
+        <summary>Can I plan routes between destinations?</summary>
+        <p>
+            Yes. Select a landmark location to open
+            Google Maps, where you can find directions
+            and plan your travel route.
+        </p>
+    </details>
+
+    <h3>GalaPoints and Rewards</h3>
+
+    <details>
+        <summary>What are GalaPoints?</summary>
+        <p>
+            Earn one GalaPoint for each verified partner check-in with an active card.
+        </p>
+    </details>
+
+    <details>
+        <summary>Can I earn points from the same landmark twice?</summary>
+        <p>
+            Yes, after a 24-hour cooldown at the same destination. At least eight distinct destinations in your current points cycle are required before redeeming merchant rewards.
+        </p>
+    </details>
+
+    <details>
+        <summary>How do I redeem my points?</summary>
+        <p>
+            Open My Account and select a recent verified partner visit. Rewards cost 8, 12 or 16 points, subject to merchant availability and one voucher per store visit.
+        </p>
+    </details>
+
+    <details>
+        <summary>Where can I check my reward history?</summary>
+        <p>
+            Your account page displays your available
+            points, visited landmarks, redeemed rewards
+            and reward history.
+        </p>
+    </details>
+
+    <details><summary>How long is my GalaQuest Card valid?</summary><p>One year from activation. Digital renewal costs ₱99; renewal with a replacement physical credential costs ₱149. Renew before expiry to keep unused points.</p></details>
+    <details><summary>What benefits come with an active card?</summary><p>VIP priority lane access and 10% off one entrance ticket per registered cardholder per visit at participating destinations.</p></details>
+    <h3>Account and Security</h3>
+
+    <details>
+        <summary>What if I did not receive my OTP?</summary>
+        <p>
+            Check your spam or junk folder, confirm
+            your email address is correct and request
+            another verification code after the
+            resend cooldown.
+        </p>
+    </details>
+
+    <details>
+        <summary>How do I update my profile?</summary>
+        <p>
+            Sign in and open My Account. You can update
+            your name, biography and home city under
+            Account Settings.
+        </p>
+    </details>
+
+    <details>
+        <summary>Are my points saved when I log out?</summary>
+        <p>
+            Yes. Your records are saved to your account. Unspent points expire if your card lapses; renewing before expiry retains them.
+        </p>
+    </details>
+
+</section>
+
+
+        <p id="statusMessage" role="status"></p>
+
+    </main>
+
+    <footer>
+
+        <a href="#home" class="footer-logo">GALAQUEST</a>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#faq">FAQs</a>
+            <a href="#landmarks">Search</a>
+            <a href="#collection">Collection</a>
+        </div>
+
+        <small>© GalaQuest Philippines</small>
+
+    </footer>
+
+</body>
+</html>
